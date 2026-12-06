@@ -2,9 +2,8 @@
 
 - **Author:** Saransh Umrao (`12413001`)
 - **Programme & Institution:** B.Tech CSE (Data Science & Analytics), IIIT Sonepat
-- **Submitted To:** Office of Dr. Mukesh Mann, Faculty Incharge - Head, Department
+- **Submitted To:** Office of Dr. Mukesh Mann
 - **GitHub:** [SaranshCodes](https://github.com/SaranshCodes)
-- **Deterministic Seed:** `12413001`
 
 ---
 
