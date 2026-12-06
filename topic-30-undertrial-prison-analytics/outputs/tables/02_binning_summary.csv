@@ -1,0 +1,14 @@
+variable,bin,count
+occupancy_equal_width_bin,Q1_Low,277
+occupancy_equal_width_bin,Q2_Mod,143
+occupancy_equal_width_bin,Q3_High,13
+occupancy_equal_width_bin,Q4_Extreme,1
+occupancy_quantile_bin,Quartile_4,109
+occupancy_quantile_bin,Quartile_1,109
+occupancy_quantile_bin,Quartile_3,108
+occupancy_quantile_bin,Quartile_2,108
+exp_per_inmate_quantile_bin,nan,104
+exp_per_inmate_quantile_bin,Exp_Q1,83
+exp_per_inmate_quantile_bin,Exp_Q4,83
+exp_per_inmate_quantile_bin,Exp_Q3,82
+exp_per_inmate_quantile_bin,Exp_Q2,82

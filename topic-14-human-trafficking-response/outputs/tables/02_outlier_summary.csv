@@ -1,0 +1,6 @@
+feature,iqr_outliers,zscore_gt3
+conviction_rate_pct,0,0
+rescue_to_identified_rate_pct,3,0
+hostile_witness_rate_pct,0,0
+Vocational_Reintegration_Rate_Pct,0,0
+Avg_Compensation_Delay_Months,0,0

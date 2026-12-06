@@ -1,0 +1,17 @@
+feature,method,bin_interval,split_thresholds,n_obs,overcrowded_rate_pct
+undertrial_share_pct,DecisionTree_Supervised,"(-inf, 52.263]","52.26, 66.52, 82.30",49,77.55
+undertrial_share_pct,DecisionTree_Supervised,"(52.263, 66.522]","52.26, 66.52, 82.30",175,65.71
+undertrial_share_pct,DecisionTree_Supervised,"(66.522, 82.297]","52.26, 66.52, 82.30",158,48.73
+undertrial_share_pct,DecisionTree_Supervised,"(82.297, inf]","52.26, 66.52, 82.30",48,68.75
+undertrial_share_pct,KBinsDiscretizer_Quantile,"Q1 [11.12, 58.76]",Quantile-4,108,68.52
+undertrial_share_pct,KBinsDiscretizer_Quantile,"Q2 [58.76, 65.70]",Quantile-4,107,66.36
+undertrial_share_pct,KBinsDiscretizer_Quantile,"Q3 [65.73, 75.07]",Quantile-4,107,56.07
+undertrial_share_pct,KBinsDiscretizer_Quantile,"Q4 [75.10, 100.00]",Quantile-4,108,53.7
+ut_gt_1yr_share_pct,DecisionTree_Supervised,"(-inf, 5.145]","5.14, 8.89, 31.74",53,47.17
+ut_gt_1yr_share_pct,DecisionTree_Supervised,"(5.145, 8.893]","5.14, 8.89, 31.74",36,33.33
+ut_gt_1yr_share_pct,DecisionTree_Supervised,"(8.893, 31.738]","5.14, 8.89, 31.74",305,69.18
+ut_gt_1yr_share_pct,DecisionTree_Supervised,"(31.738, inf]","5.14, 8.89, 31.74",36,41.67
+ut_gt_1yr_share_pct,KBinsDiscretizer_Quantile,"Q1 [0.00, 10.46]",Quantile-4,108,45.37
+ut_gt_1yr_share_pct,KBinsDiscretizer_Quantile,"Q2 [10.61, 18.31]",Quantile-4,107,62.62
+ut_gt_1yr_share_pct,KBinsDiscretizer_Quantile,"Q3 [18.34, 24.51]",Quantile-4,107,68.22
+ut_gt_1yr_share_pct,KBinsDiscretizer_Quantile,"Q4 [24.78, 88.52]",Quantile-4,108,68.52

@@ -1,0 +1,7 @@
+metric,population_n,sample_n,population_mean,sample_mean,mean_rel_diff_pct,population_std,sample_std
+occupancy_rate_pct,434,131,118.689,111.583,5.99,57.956,64.694
+undertrial_share_pct,430,129,66.095,65.02,1.63,14.01,15.031
+ut_gt_1yr_share_pct,430,129,18.656,18.5,0.83,12.121,14.637
+staff_deficit_pct,324,97,17.604,15.77,10.42,14.822,13.807
+exp_per_inmate_inr,330,101,15568.007,15218.171,2.25,10501.208,10211.892
+legal_aid_per_100_undertrials,428,129,32.383,35.02,8.14,66.597,75.709

@@ -1,0 +1,6 @@
+feature,pre_median,pre_iqr,pre_max,robust_median,robust_iqr,robust_max,standard_mean,standard_iqr,standard_max
+occupancy_rate_pct,111.32,59.82,500.0,0.0,1.0,6.4972,0.0,1.0334,6.5869
+exp_per_inmate_inr,12783.72,10663.48,72066.73,0.0,1.0,5.5594,-0.0,1.017,5.3884
+incident_rate_per_1000,0.0,0.12,12.27,0.0,1.0,100.6319,0.0,0.095,9.2856
+legal_aid_per_100_undertrials,6.97,22.63,445.74,-0.0,1.0,19.3866,-0.0,0.3402,6.2141
+staff_deficit_pct,14.08,19.0,66.88,0.0,1.0,2.7789,-0.0,1.2839,3.3297

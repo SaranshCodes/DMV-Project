@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "description": "Semi-structured regional, judicial, legal-aid, and open-prison metadata for all 36 Indian States and Union Territories",
+    "total_entities": 36,
+    "zones": ["North", "Central", "East", "West", "South", "North-East"],
+    "historical_mergers": {
+      "Dadra and Nagar Haveli": "Dadra and Nagar Haveli and Daman and Diu",
+      "Daman and Diu": "Dadra and Nagar Haveli and Daman and Diu"
+    }
+  },
+  "states": [
+    {"canonical_name": "Andaman & Nicobar Islands", "entity_type": "UT", "zone": "South", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Andhra Pradesh", "entity_type": "State", "zone": "South", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Arunachal Pradesh", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Assam", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": true},
+    {"canonical_name": "Bihar", "entity_type": "State", "zone": "East", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Chandigarh", "entity_type": "UT", "zone": "North", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": false},
+    {"canonical_name": "Chhattisgarh", "entity_type": "State", "zone": "Central", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": false},
+    {"canonical_name": "Dadra and Nagar Haveli and Daman and Diu", "entity_type": "UT", "zone": "West", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Delhi", "entity_type": "UT", "zone": "North", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Goa", "entity_type": "State", "zone": "West", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": false},
+    {"canonical_name": "Gujarat", "entity_type": "State", "zone": "West", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Haryana", "entity_type": "State", "zone": "North", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": false},
+    {"canonical_name": "Himachal Pradesh", "entity_type": "State", "zone": "North", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": true},
+    {"canonical_name": "Jammu & Kashmir", "entity_type": "UT", "zone": "North", "high_court_benches": 2, "dlsa_coverage_tier": "Moderate", "open_prison_available": false},
+    {"canonical_name": "Jharkhand", "entity_type": "State", "zone": "East", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": true},
+    {"canonical_name": "Karnataka", "entity_type": "State", "zone": "South", "high_court_benches": 3, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Kerala", "entity_type": "State", "zone": "South", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Ladakh", "entity_type": "UT", "zone": "North", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Lakshadweep", "entity_type": "UT", "zone": "South", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Madhya Pradesh", "entity_type": "State", "zone": "Central", "high_court_benches": 3, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Maharashtra", "entity_type": "State", "zone": "West", "high_court_benches": 3, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Manipur", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Meghalaya", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Mizoram", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Nagaland", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Limited", "open_prison_available": false},
+    {"canonical_name": "Odisha", "entity_type": "State", "zone": "East", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": true},
+    {"canonical_name": "Puducherry", "entity_type": "UT", "zone": "South", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": false},
+    {"canonical_name": "Punjab", "entity_type": "State", "zone": "North", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Rajasthan", "entity_type": "State", "zone": "North", "high_court_benches": 2, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Sikkim", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": false},
+    {"canonical_name": "Tamil Nadu", "entity_type": "State", "zone": "South", "high_court_benches": 2, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Telangana", "entity_type": "State", "zone": "South", "high_court_benches": 1, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Tripura", "entity_type": "State", "zone": "North-East", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": false},
+    {"canonical_name": "Uttar Pradesh", "entity_type": "State", "zone": "Central", "high_court_benches": 2, "dlsa_coverage_tier": "High", "open_prison_available": true},
+    {"canonical_name": "Uttarakhand", "entity_type": "State", "zone": "Central", "high_court_benches": 1, "dlsa_coverage_tier": "Moderate", "open_prison_available": true},
+    {"canonical_name": "West Bengal", "entity_type": "State", "zone": "East", "high_court_benches": 2, "dlsa_coverage_tier": "High", "open_prison_available": true}
+  ]
+}

@@ -1,0 +1,2 @@
+train_rows,test_rows,train_overcrowded_rate,test_overcrowded_rate,transformed_feature_count,train_nans_after_pipeline,test_nans_after_pipeline
+347,87,60.52,60.92,26,0,0

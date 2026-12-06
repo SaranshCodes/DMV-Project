@@ -1,0 +1,374 @@
+{
+  "metadata": {
+    "description": "AHTU, prosecution, government, and NGO coordination metadata across 36 Indian States/UTs",
+    "total_entities": 36,
+    "historical_mergers": {
+      "D & N Haveli": "Dadra and Nagar Haveli and Daman and Diu",
+      "Daman & Diu": "Dadra and Nagar Haveli and Daman and Diu",
+      "D & N HAVELI": "Dadra and Nagar Haveli and Daman and Diu",
+      "DAMAN & DIU": "Dadra and Nagar Haveli and Daman and Diu"
+    }
+  },
+  "states": [
+    {
+      "canonical_name": "Andaman & Nicobar Islands",
+      "entity_type": "UT",
+      "zone": "South",
+      "functional_ahtus": 2,
+      "ahtu_ngo_prosecutor_sync_score": 78,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Andhra Pradesh",
+      "entity_type": "State",
+      "zone": "South",
+      "functional_ahtus": 24,
+      "ahtu_ngo_prosecutor_sync_score": 65,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Arunachal Pradesh",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 6,
+      "ahtu_ngo_prosecutor_sync_score": 46,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Weak"
+    },
+    {
+      "canonical_name": "Assam",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 31,
+      "ahtu_ngo_prosecutor_sync_score": 38,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Bihar",
+      "entity_type": "State",
+      "zone": "East",
+      "functional_ahtus": 38,
+      "ahtu_ngo_prosecutor_sync_score": 55,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Chandigarh",
+      "entity_type": "UT",
+      "zone": "North",
+      "functional_ahtus": 4,
+      "ahtu_ngo_prosecutor_sync_score": 56,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Chhattisgarh",
+      "entity_type": "State",
+      "zone": "Central",
+      "functional_ahtus": 16,
+      "ahtu_ngo_prosecutor_sync_score": 73,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "entity_type": "UT",
+      "zone": "West",
+      "functional_ahtus": 1,
+      "ahtu_ngo_prosecutor_sync_score": 85,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Delhi",
+      "entity_type": "UT",
+      "zone": "North",
+      "functional_ahtus": 24,
+      "ahtu_ngo_prosecutor_sync_score": 77,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Goa",
+      "entity_type": "State",
+      "zone": "West",
+      "functional_ahtus": 11,
+      "ahtu_ngo_prosecutor_sync_score": 67,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Gujarat",
+      "entity_type": "State",
+      "zone": "West",
+      "functional_ahtus": 17,
+      "ahtu_ngo_prosecutor_sync_score": 69,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Haryana",
+      "entity_type": "State",
+      "zone": "North",
+      "functional_ahtus": 18,
+      "ahtu_ngo_prosecutor_sync_score": 55,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Himachal Pradesh",
+      "entity_type": "State",
+      "zone": "North",
+      "functional_ahtus": 6,
+      "ahtu_ngo_prosecutor_sync_score": 64,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Jammu & Kashmir",
+      "entity_type": "UT",
+      "zone": "North",
+      "functional_ahtus": 8,
+      "ahtu_ngo_prosecutor_sync_score": 62,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Jharkhand",
+      "entity_type": "State",
+      "zone": "East",
+      "functional_ahtus": 29,
+      "ahtu_ngo_prosecutor_sync_score": 34,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Karnataka",
+      "entity_type": "State",
+      "zone": "South",
+      "functional_ahtus": 23,
+      "ahtu_ngo_prosecutor_sync_score": 73,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Kerala",
+      "entity_type": "State",
+      "zone": "South",
+      "functional_ahtus": 16,
+      "ahtu_ngo_prosecutor_sync_score": 75,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Ladakh",
+      "entity_type": "UT",
+      "zone": "North",
+      "functional_ahtus": 5,
+      "ahtu_ngo_prosecutor_sync_score": 47,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Lakshadweep",
+      "entity_type": "UT",
+      "zone": "South",
+      "functional_ahtus": 3,
+      "ahtu_ngo_prosecutor_sync_score": 70,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Madhya Pradesh",
+      "entity_type": "State",
+      "zone": "Central",
+      "functional_ahtus": 26,
+      "ahtu_ngo_prosecutor_sync_score": 57,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Maharashtra",
+      "entity_type": "State",
+      "zone": "West",
+      "functional_ahtus": 39,
+      "ahtu_ngo_prosecutor_sync_score": 88,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Manipur",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 10,
+      "ahtu_ngo_prosecutor_sync_score": 37,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Weak"
+    },
+    {
+      "canonical_name": "Meghalaya",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 7,
+      "ahtu_ngo_prosecutor_sync_score": 49,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Mizoram",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 6,
+      "ahtu_ngo_prosecutor_sync_score": 47,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Nagaland",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 7,
+      "ahtu_ngo_prosecutor_sync_score": 39,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Weak"
+    },
+    {
+      "canonical_name": "Odisha",
+      "entity_type": "State",
+      "zone": "East",
+      "functional_ahtus": 30,
+      "ahtu_ngo_prosecutor_sync_score": 55,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Weak"
+    },
+    {
+      "canonical_name": "Puducherry",
+      "entity_type": "UT",
+      "zone": "South",
+      "functional_ahtus": 6,
+      "ahtu_ngo_prosecutor_sync_score": 80,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Punjab",
+      "entity_type": "State",
+      "zone": "North",
+      "functional_ahtus": 13,
+      "ahtu_ngo_prosecutor_sync_score": 57,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Limited",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Rajasthan",
+      "entity_type": "State",
+      "zone": "North",
+      "functional_ahtus": 25,
+      "ahtu_ngo_prosecutor_sync_score": 58,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Sikkim",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 3,
+      "ahtu_ngo_prosecutor_sync_score": 41,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Weak"
+    },
+    {
+      "canonical_name": "Tamil Nadu",
+      "entity_type": "State",
+      "zone": "South",
+      "functional_ahtus": 22,
+      "ahtu_ngo_prosecutor_sync_score": 71,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Telangana",
+      "entity_type": "State",
+      "zone": "South",
+      "functional_ahtus": 32,
+      "ahtu_ngo_prosecutor_sync_score": 67,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "High",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Tripura",
+      "entity_type": "State",
+      "zone": "North-East",
+      "functional_ahtus": 8,
+      "ahtu_ngo_prosecutor_sync_score": 40,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    },
+    {
+      "canonical_name": "Uttar Pradesh",
+      "entity_type": "State",
+      "zone": "Central",
+      "functional_ahtus": 30,
+      "ahtu_ngo_prosecutor_sync_score": 54,
+      "interstate_sop_active": false,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "Uttarakhand",
+      "entity_type": "State",
+      "zone": "Central",
+      "functional_ahtus": 9,
+      "ahtu_ngo_prosecutor_sync_score": 39,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Strong"
+    },
+    {
+      "canonical_name": "West Bengal",
+      "entity_type": "State",
+      "zone": "East",
+      "functional_ahtus": 42,
+      "ahtu_ngo_prosecutor_sync_score": 46,
+      "interstate_sop_active": true,
+      "dlsa_victim_fund_tier": "Moderate",
+      "ahtu_readiness_tier": "Developing"
+    }
+  ]
+}

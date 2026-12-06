@@ -1,0 +1,8 @@
+feature,valid_n,mean,median,zscore_outliers_gt3,iqr_lower_fence,iqr_upper_fence,iqr_outliers
+occupancy_rate_pct,434,118.69,111.32,7,-7.22,232.07,17
+undertrial_share_pct,430,66.1,65.71,7,34.26,99.59,14
+ut_gt_1yr_share_pct,430,18.66,18.33,3,-10.83,46.04,12
+staff_deficit_pct,324,17.6,14.08,6,-21.77,54.23,11
+exp_per_inmate_inr,330,15568.01,12783.72,6,-7084.41,35569.52,15
+incident_rate_per_1000,429,0.35,0.0,11,-0.18,0.3,69
+legal_aid_per_100_undertrials,428,32.38,6.97,15,-33.31,57.22,65

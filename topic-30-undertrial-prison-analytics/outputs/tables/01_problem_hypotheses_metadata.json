@@ -1,0 +1,43 @@
+{
+  "problem_formulation": {
+    "topic": "Topic 30: Undertrial Detention and Prison Overcrowding in India",
+    "random_seed": 12413001,
+    "problem_statement": "Indian prisons face chronic overcrowding driven disproportionately by prolonged pre-trial detention of undertrial prisoners, uneven administrative staffing and inmate welfare expenditure, and socio-economic barriers to bail and legal aid. This project integrates longitudinal NCRB prison records (2001-2013), PSI 2020 cross-sectional prisoner demographics, and regional judicial/DLSA metadata to quantify structural drivers and evaluate reform pathways.",
+    "objectives": [
+      "O1: Quantify state-wise and jail-type prison capacity, occupancy rates, and overcrowding trends.",
+      "O2: Measure undertrial share of total prison population and its relationship with occupancy pressure.",
+      "O3: Analyze prolonged pre-trial detention durations (<3 months to >5 years) across states and offence groups.",
+      "O4: Evaluate socio-economic vulnerability profiles (illiteracy, domicile, age, gender) via PSI 2020 integration.",
+      "O5: Assess institutional staffing deficits (sanctioned vs. actual/medical staff) and per-inmate expenditure.",
+      "O6: Examine bail/acquittal releases, legal-aid coverage, rehabilitation, and prison disturbance incidents."
+    ],
+    "hypotheses": {
+      "H1": "Higher undertrial inmate share is positively associated with prison occupancy rate (overcrowding).",
+      "H2": "Higher socio-economic vulnerability (illiteracy, lower educational attainment, and out-of-state domicile) is associated with higher shares of prolonged (>1-year) undertrial detention.",
+      "H3": "Higher prison staff deficit (sanctioned minus actual strength) and lower per-inmate welfare/medical expenditure are associated with elevated prison incidents and weaker welfare/rehabilitation outcomes."
+    }
+  },
+  "state_zones_count": 36,
+  "capacity_and_occupancy_audit": {
+    "total_capacity_rows": 4023,
+    "zero_or_neg_capacity_all_jail_types": 1857,
+    "zero_or_neg_capacity_total_row_level": 0,
+    "negative_population_rows": 0,
+    "overcrowded_state_year_pct": 60.6,
+    "mean_state_year_occupancy_pct": 118.69,
+    "max_state_year_occupancy_pct": 500.0,
+    "population_vs_inmates_mismatches": 0,
+    "sub_jail_label_drift_count": 35
+  },
+  "psi_2020_audit": {
+    "psi_raw_rows": 39,
+    "psi_aggregate_rows_removed": 3,
+    "psi_aggregate_labels": [
+      "Total (States)",
+      "Total (UTs)",
+      "Total (All-India)"
+    ],
+    "psi_state_rows_retained": 36
+  },
+  "releases_2013_undertrial_rows": 0
+}

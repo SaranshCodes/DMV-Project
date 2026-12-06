@@ -1,0 +1,149 @@
+olap_operation,slice_or_note,zone,canonical_state,jail_category,detention_duration,year,capacity_total,inmates_total,undertrials_total,occupancy_rate_pct
+Roll-Up (National),State -> Zone -> National,National (All India),All,All,All,2001-2013,3664943.0,4702710.0,3134480.0,128.32
+Roll-Up (Zone),State -> Zone,Central,All,All,All,2001-2013,897788.0,1497032.0,985005.0,166.75
+Roll-Up (Zone),State -> Zone,West,All,All,All,2001-2013,373802.0,475351.0,301876.0,127.17
+Roll-Up (Zone),State -> Zone,North,All,All,All,2001-2013,656869.0,805886.0,532311.0,122.69
+Roll-Up (Zone),State -> Zone,East,All,All,All,2001-2013,916579.0,1104049.0,859093.0,120.45
+Roll-Up (Zone),State -> Zone,South,All,All,All,2001-2013,663511.0,664908.0,360809.0,100.21
+Roll-Up (Zone),State -> Zone,North-East,All,All,All,2001-2013,156394.0,155484.0,95386.0,99.42
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Chhattisgarh,Central Jail,All,2001-2013,3165.54,7842.69,3087.0,247.02
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Chhattisgarh,Sub-Jail,All,2001-2013,799.38,1567.46,1484.46,201.06
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Uttarakhand,Sub-Jail,All,2001-2013,506.77,852.92,791.0,190.55
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Uttar Pradesh,District Jail,All,2001-2013,31562.85,57119.0,47973.92,180.77
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Chhattisgarh,District Jail,All,2001-2013,1129.54,2037.0,1856.85,179.8
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Madhya Pradesh,Central Jail,All,2001-2013,9327.54,16178.69,4602.92,179.7
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Uttar Pradesh,Central Jail,All,2001-2013,6731.69,11003.0,2337.77,162.88
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Uttar Pradesh,Sub-Jail,All,2001-2013,423.85,659.54,540.23,157.51
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Madhya Pradesh,District Jail,All,2001-2013,5217.38,6885.92,4833.77,133.09
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Madhya Pradesh,Sub-Jail,All,2001-2013,6788.31,8346.46,7211.62,125.68
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Uttarakhand,District Jail,All,2001-2013,1467.15,1837.77,1024.77,125.16
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,Central,Uttarakhand,Central Jail,All,2001-2013,512.0,37.67,0.0,7.36
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Delhi,Central Jail,All,2001-2013,4373.92,10443.62,8185.08,247.08
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Haryana,Sub-Jail,All,2001-2013,154.44,294.0,290.0,185.91
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Haryana,District Jail,All,2001-2013,8165.15,10112.62,6255.85,152.99
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Punjab,Sub-Jail,All,2001-2013,771.77,1147.08,956.62,152.03
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Punjab,District Jail,All,2001-2013,1888.62,2824.92,1762.08,148.14
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Punjab,Central Jail,All,2001-2013,8711.77,12173.77,7854.69,139.44
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Haryana,Central Jail,All,2001-2013,2248.0,3049.23,1745.15,135.64
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Delhi,District Jail,All,2001-2013,1050.0,1422.5,1126.2,135.48
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Himachal Pradesh,Sub-Jail,All,2001-2013,289.38,367.46,328.31,132.71
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Himachal Pradesh,District Jail,All,2001-2013,237.0,276.15,147.23,121.95
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Himachal Pradesh,Central Jail,All,2001-2013,570.62,661.54,138.85,116.83
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Rajasthan,Central Jail,All,2001-2013,7683.38,8028.92,3527.77,104.12
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Rajasthan,District Jail,All,2001-2013,4670.15,4256.77,3562.08,92.88
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Jammu & Kashmir,District Jail,All,2001-2013,1542.31,1297.69,1042.85,84.53
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Jammu & Kashmir,Central Jail,All,2001-2013,1201.54,820.08,511.15,68.7
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Rajasthan,Sub-Jail,All,2001-2013,3490.38,2394.0,2378.85,68.53
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Jammu & Kashmir,Sub-Jail,All,2001-2013,189.85,104.85,92.92,67.36
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,North,Chandigarh,Central Jail,All,2001-2013,1000.0,618.71,394.14,61.87
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Gujarat,Central Jail,All,2001-2013,3463.54,5781.69,2173.69,188.82
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Gujarat,District Jail,All,2001-2013,2090.62,3357.31,2650.38,170.56
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Goa,Sub-Jail,All,2001-2013,132.69,173.08,148.85,133.35
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Maharashtra,Central Jail,All,2001-2013,12948.92,16962.31,9769.85,133.11
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Gujarat,Sub-Jail,All,2001-2013,1364.92,1727.62,1555.46,131.16
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Maharashtra,District Jail,All,2001-2013,5126.92,6652.0,6024.92,130.68
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Goa,Central Jail,All,2001-2013,151.46,146.69,20.77,96.5
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Dadra and Nagar Haveli and Daman and Diu,Sub-Jail,All,2001-2013,178.46,105.69,89.85,59.99
+Drill-Down (Zone->State->Jail),Top 3 Overcrowded Zones,West,Maharashtra,Sub-Jail,All,2001-2013,2205.5,133.88,130.62,6.16
+Slice (Year=2013),Fixed Slice: Year == 2013,Central,All,Central Jail,All,2013,25559.0,41780.0,14123.0,163.46
+Slice (Year=2013),Fixed Slice: Year == 2013,Central,All,District Jail,All,2013,49161.0,84232.0,63269.0,171.34
+Slice (Year=2013),Fixed Slice: Year == 2013,Central,All,Open Jail,All,2013,325.0,176.0,0.0,54.15
+Slice (Year=2013),Fixed Slice: Year == 2013,Central,All,Special Jail,All,2013,788.0,423.0,5.0,53.68
+Slice (Year=2013),Fixed Slice: Year == 2013,Central,All,Sub-Jail,All,2013,8896.0,10997.0,9436.0,123.62
+Slice (Year=2013),Fixed Slice: Year == 2013,Central,All,Women Jail,All,2013,420.0,303.0,0.0,72.14
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,Borstal School,All,2013,100.0,61.0,61.0,61.0
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,Central Jail,All,2013,34385.0,33781.0,21240.0,98.24
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,District Jail,All,2013,30456.0,32807.0,29394.0,107.72
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,Open Jail,All,2013,399.0,301.0,17.0,75.44
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,Special Jail,All,2013,5680.0,3122.0,2299.0,54.96
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,Sub-Jail,All,2013,16966.0,16199.0,14824.0,95.48
+Slice (Year=2013),Fixed Slice: Year == 2013,East,All,Women Jail,All,2013,535.0,459.0,258.0,85.79
+Slice (Year=2013),Fixed Slice: Year == 2013,North,All,Borstal School,All,2013,1197.0,602.0,361.0,50.29
+Slice (Year=2013),Fixed Slice: Year == 2013,North,All,Central Jail,All,2013,31932.0,46075.0,29920.0,144.29
+Slice (Year=2013),Fixed Slice: Year == 2013,North,All,District Jail,All,2013,24036.0,28874.0,19777.0,120.13
+Slice (Year=2013),Fixed Slice: Year == 2013,North,All,Open Jail,All,2013,781.0,772.0,0.0,98.85
+Slice (Year=2013),Fixed Slice: Year == 2013,North,All,Sub-Jail,All,2013,5033.0,5433.0,4975.0,107.95
+Slice (Year=2013),Fixed Slice: Year == 2013,North,All,Women Jail,All,2013,1189.0,1194.0,785.0,100.42
+Slice (Year=2013),Fixed Slice: Year == 2013,North-East,All,Central Jail,All,2013,7288.0,5018.0,2900.0,68.85
+Slice (Year=2013),Fixed Slice: Year == 2013,North-East,All,District Jail,All,2013,5720.0,6415.0,4279.0,112.15
+Slice (Year=2013),Fixed Slice: Year == 2013,North-East,All,Open Jail,All,2013,100.0,27.0,0.0,27.0
+Slice (Year=2013),Fixed Slice: Year == 2013,North-East,All,Special Jail,All,2013,372.0,323.0,248.0,86.83
+Slice (Year=2013),Fixed Slice: Year == 2013,North-East,All,Sub-Jail,All,2013,1156.0,570.0,426.0,49.31
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Borstal School,All,2013,1036.0,532.0,508.0,51.35
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Central Jail,All,2013,29665.0,30901.0,14793.0,104.17
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,District Jail,All,2013,10105.0,8989.0,7477.0,88.96
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Open Jail,All,2013,1239.0,720.0,0.0,58.11
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Others,All,2013,392.0,148.0,0.0,37.76
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Special Jail,All,2013,2754.0,1839.0,1516.0,66.78
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Sub-Jail,All,2013,10556.0,7904.0,7696.0,74.88
+Slice (Year=2013),Fixed Slice: Year == 2013,South,All,Women Jail,All,2013,2221.0,943.0,512.0,42.46
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Borstal School,All,2013,105.0,29.0,0.0,27.62
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Central Jail,All,2013,22592.0,25970.0,15560.0,114.95
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,District Jail,All,2013,7431.0,9662.0,8915.0,130.02
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Open Jail,All,2013,1472.0,1031.0,0.0,70.04
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Others,All,2013,73.0,112.0,102.0,153.42
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Special Jail,All,2013,896.0,593.0,443.0,66.18
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Sub-Jail,All,2013,4386.0,2178.0,1958.0,49.66
+Slice (Year=2013),Fixed Slice: Year == 2013,West,All,Women Jail,All,2013,462.0,497.0,426.0,107.58
+Slice (Detention>1Yr),Fixed Slice: Detention_Duration == '> 1 Year',Central,All,All,> 1 Year,2001-2013,,,208182.0,
+Slice (Detention>1Yr),Fixed Slice: Detention_Duration == '> 1 Year',East,All,All,> 1 Year,2001-2013,,,197205.0,
+Slice (Detention>1Yr),Fixed Slice: Detention_Duration == '> 1 Year',North,All,All,> 1 Year,2001-2013,,,127083.0,
+Slice (Detention>1Yr),Fixed Slice: Detention_Duration == '> 1 Year',North-East,All,All,> 1 Year,2001-2013,,,12451.0,
+Slice (Detention>1Yr),Fixed Slice: Detention_Duration == '> 1 Year',South,All,All,> 1 Year,2001-2013,,,34342.0,
+Slice (Detention>1Yr),Fixed Slice: Detention_Duration == '> 1 Year',West,All,All,> 1 Year,2001-2013,,,72714.0,
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2001,4543.0,9667.0,4921.0,212.79
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2002,4523.0,10006.0,4961.0,221.22
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2003,4693.0,8861.0,4128.0,188.81
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2004,4563.0,8873.0,4337.0,194.46
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2005,4563.0,9821.0,5509.0,215.23
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2006,5299.0,10359.0,6073.0,195.49
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2007,5407.0,10451.0,5899.0,193.29
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2008,5219.0,11230.0,6457.0,215.18
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2009,5219.0,12142.0,7269.0,232.65
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2010,5449.0,12915.0,7699.0,237.02
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2011,5430.0,13918.0,8275.0,256.32
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2012,5850.0,14780.0,8799.0,252.65
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",Central,Chhattisgarh,All,All,2013,6070.0,15840.0,9241.0,260.96
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2001,5567.0,11348.0,8212.0,203.84
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2002,5541.0,11358.0,7717.0,204.98
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2003,6785.0,12099.0,7504.0,178.32
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2004,5607.0,12010.0,7396.0,214.2
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2005,10290.0,12547.0,7717.0,121.93
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2007,10482.0,13093.0,8117.0,124.91
+Dice (High-Risk No-Open-Prison),"Zone in [North,Central,East] & Occ>120% & open_prison==False",North,Haryana,All,All,2008,10482.0,14049.0,8662.0,134.03
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),Central,All,Central Jail,All,2001-2013,,,,183.02
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),East,All,Central Jail,All,2001-2013,,,,124.11
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North,All,Central Jail,All,2001-2013,,,,129.25
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North-East,All,Central Jail,All,2001-2013,,,,98.7
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),South,All,Central Jail,All,2001-2013,,,,112.93
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),West,All,Central Jail,All,2001-2013,,,,139.47
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),Central,All,District Jail,All,2001-2013,,,,154.7
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),East,All,District Jail,All,2001-2013,,,,145.7
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North,All,District Jail,All,2001-2013,,,,122.15
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North-East,All,District Jail,All,2001-2013,,,,96.24
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),South,All,District Jail,All,2001-2013,,,,127.32
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),West,All,District Jail,All,2001-2013,,,,150.62
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),Central,All,Open Jail,All,2001-2013,,,,49.01
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),East,All,Open Jail,All,2001-2013,,,,79.93
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North,All,Open Jail,All,2001-2013,,,,72.22
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North-East,All,Open Jail,All,2001-2013,,,,34.77
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),South,All,Open Jail,All,2001-2013,,,,54.29
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),West,All,Open Jail,All,2001-2013,,,,76.28
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),Central,All,Special Jail,All,2001-2013,,,,45.94
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),East,All,Special Jail,All,2001-2013,,,,107.21
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North,All,Special Jail,All,2001-2013,,,,13.7
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North-East,All,Special Jail,All,2001-2013,,,,78.33
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),South,All,Special Jail,All,2001-2013,,,,89.15
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),West,All,Special Jail,All,2001-2013,,,,73.66
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),Central,All,Sub-Jail,All,2001-2013,,,,168.7
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),East,All,Sub-Jail,All,2001-2013,,,,159.77
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North,All,Sub-Jail,All,2001-2013,,,,117.07
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North-East,All,Sub-Jail,All,2001-2013,,,,96.95
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),South,All,Sub-Jail,All,2001-2013,,,,81.61
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),West,All,Sub-Jail,All,2001-2013,,,,90.81
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),Central,All,Women Jail,All,2001-2013,,,,126.88
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),East,All,Women Jail,All,2001-2013,,,,68.41
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North,All,Women Jail,All,2001-2013,,,,113.69
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),North-East,All,Women Jail,All,2001-2013,,,,62.22
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),South,All,Women Jail,All,2001-2013,,,,91.53
+Pivot (Zone x Jail_Category),Mean Occupancy Rate (%),West,All,Women Jail,All,2001-2013,,,,130.1

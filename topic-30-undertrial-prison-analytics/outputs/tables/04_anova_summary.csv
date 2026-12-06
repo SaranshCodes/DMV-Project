@@ -1,0 +1,5 @@
+test,f_stat,p_value,significant
+H1: Occupancy ~ Zone,12.943,9.694539855050491e-12,True
+H1: Occupancy ~ Jail Category,40.413,4.172552534419672e-39,True
+H2: >1-Yr Detention ~ Zone,21.701,2.325552108086721e-19,True
+H3: Occupancy ~ Open Prison,30.952,4.645563142449179e-08,True

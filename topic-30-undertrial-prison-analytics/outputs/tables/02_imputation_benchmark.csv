@@ -1,0 +1,5 @@
+imputer,complete_rows_used,masked_entries,rmse_standardized,mae_standardized,r2_score
+KNNImputer(k=5),298,436,0.8144,0.4916,0.2234
+IterativeImputer(BayesianRidge),298,436,0.8954,0.5738,0.0613
+SimpleImputer(mean),298,436,0.9284,0.6237,-0.0091
+SimpleImputer(median),298,436,0.9493,0.5731,-0.055

@@ -1,0 +1,4 @@
+var_x,var_y,chi2_statistic,dof,p_value,significant_alpha_0_05
+zone,overcrowding_severity,111.2149,15,9.420682362675047e-17,True
+dlsa_coverage_tier,overcrowded_flag,36.5457,2,1.1593230873673075e-08,True
+open_prison_available,overcrowded_flag,41.5258,1,1.1632551238579854e-10,True

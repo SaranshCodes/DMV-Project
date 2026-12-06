@@ -1,0 +1,13 @@
+hypothesis,test_description,group_variable,target_variable,n_groups,total_n,anova_f_stat,anova_p_value,kruskal_h_stat,kruskal_p_value,significant_alpha_0_05
+H1,Occupancy Rate across Geographic Zones,zone,occupancy_rate_pct,6,434,12.9432,9.694539855050491e-12,70.2448,9.11370445285916e-14,True
+H1,Occupancy Rate across Undertrial Share Tiers,undertrial_tier,occupancy_rate_pct,3,430,1.8316,0.16140990677034533,5.371,0.06818630274584887,False
+H1,Occupancy Rate across >1-Yr Detention Tiers,gt_1yr_tier,occupancy_rate_pct,3,430,11.1018,1.9940119344992736e-05,20.7176,3.171310054535985e-05,True
+H2,>1-Yr Detention across PSI-2020 Illiteracy Tiers (State Means),illiteracy_tier,ut_gt_1yr_share_pct,3,34,1.5662,0.22492586637217243,2.5306,0.2821498303324529,False
+H2,>1-Yr Detention across PSI-2020 Out-of-State Domicile Tiers (State Means),domicile_tier,ut_gt_1yr_share_pct,3,34,1.4663,0.2463509455034241,2.5306,0.2821498303324529,False
+H2,>1-Yr Detention across PSI-2020 Illiteracy Tiers (Panel),illiteracy_tier,ut_gt_1yr_share_pct,3,430,11.2667,1.704854627267684e-05,26.994,1.375079636719561e-06,True
+H3,Occupancy Rate across Staff Deficit Tiers,staff_deficit_tier,occupancy_rate_pct,3,324,12.5236,5.792080865956645e-06,15.0902,0.0005287014087067683,True
+H3,Incident Rate across Staff Deficit Tiers,staff_deficit_tier,incident_rate_per_1000,3,323,0.3466,0.707363847590525,11.5661,0.0030792875449253995,True
+H3,Incident Rate across Per-Inmate Expenditure Quartiles,exp_per_inmate_quantile_bin,incident_rate_per_1000,5,429,1.2625,0.2840386328933525,14.1113,0.006948312571416976,True
+H3,Occupancy Rate across Jail Categories,jail_category,occupancy_rate_pct,6,1521,40.4132,4.172552534419672e-39,230.3133,9.163190994965959e-48,True
+H3,Occupancy Rate: Open Prison Available vs. Unavailable,open_prison_available,occupancy_rate_pct,2,434,30.9523,4.645563142449179e-08,51.399,7.537879744945384e-13,True
+H3,Legal Aid per 100 Undertrials across DLSA Tiers,dlsa_coverage_tier,legal_aid_per_100_undertrials,3,428,0.5075,0.6023554286774486,31.9558,1.1504951805115306e-07,True

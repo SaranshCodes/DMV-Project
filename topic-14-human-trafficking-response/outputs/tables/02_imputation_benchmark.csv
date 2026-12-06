@@ -1,0 +1,4 @@
+method,rmse
+KNNImputer(k=5),0.7972
+SimpleImputer(median),0.9756
+SimpleImputer(mean),0.976

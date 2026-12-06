@@ -1,0 +1,6 @@
+test,f_stat,p_value,significant
+O1: Rescue-to-Identified ~ Zone,20.032,1.3449185264358932e-17,True
+O2: Conviction ~ Legal/Protection Tier,37.306,2.548701851409499e-15,True
+O3: Agency Sync ~ Interstate SOP,23.098,2.269545450604675e-06,True
+O4: Conviction ~ Hostile Witness Tier,41.95,4.3313486552187834e-17,True
+O5: Reintegration ~ Compensation Tier,37.968,2.072658321817827e-15,True

@@ -1,0 +1,10 @@
+dataset_key,file_name,domain,rows,columns,year_coverage,raw_state_variants,canonical_states,aggregate_total_rows,duplicate_rows,overall_missing_pct,unmapped_states
+capacity,Population_and_capacity_of_jails.csv,Capacity & Occupancy,4023,10,2001-2013,70,34,0,0,0.0,All Mapped (0)
+inmates,Jail wise population of prison inmates.csv,Capacity & Occupancy (Undertrial Composition),4023,18,2001-2013,36,34,0,0,0.0,All Mapped (0)
+detention_period,Period_of_detention_of_undertrials.csv,Prolonged Pre-Trial Detention,3576,6,2001-2013,36,34,0,0,0.0,All Mapped (0)
+staff_strength,Strength_of_officials.CSV,Administration & Welfare (Staffing),36612,5,2001-2010,35,34,0,0,0.0,All Mapped (0)
+expenditure,Expenditure_on_inmates.CSV,Administration & Welfare (Expenditure),2394,4,2001-2010,35,34,0,0,0.0,All Mapped (0)
+tranquillity,Tranquillity.csv,Administration & Welfare (Prison Incidents),1336,8,2001-2013,36,34,0,0,0.0,All Mapped (0)
+releases,Inmates_released.csv,"Bail, Legal-Aid & Reform (Bail/Acquittal Releases)",8485,6,2001-2013,70,34,0,0,0.0,All Mapped (0)
+rehabilitation,Rehabilitation.csv,"Bail, Legal-Aid & Reform (Legal Aid & Rehabilitation)",445,5,2001-2013,35,34,0,0,0.0,All Mapped (0)
+psi_2020,Prisoners_data.csv,Socio-Economic Join (PSI 2020),39,87,2020 (Cross-Section),36,36,3,0,0.0,All Mapped (0)
